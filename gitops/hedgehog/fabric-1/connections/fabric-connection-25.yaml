@@ -1,0 +1,17 @@
+apiVersion: wiring.githedgehog.com/v1alpha2
+kind: Connection
+metadata:
+  name: fabric-connection-25
+  namespace: default
+  labels:
+    fabric.githedgehog.com/fabric: fabric-1
+    test.githedgehog.com/generated: "true"
+spec:
+  # Generated test CRD for state-based testing
+  # This file contains valid Kubernetes YAML structure
+  # for deterministic CNOC GUI validation
+  description: "Test Connection for fabric-connection-25"
+  enabled: true
+  configuration:
+    type: "connection"
+    priority: 100

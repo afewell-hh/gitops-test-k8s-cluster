@@ -1,0 +1,17 @@
+apiVersion: vpc.githedgehog.com/v1alpha2
+kind: VPC
+metadata:
+  name: vpc-02
+  namespace: default
+  labels:
+    fabric.githedgehog.com/fabric: fabric-1
+    test.githedgehog.com/generated: "true"
+spec:
+  # Generated test CRD for state-based testing
+  # This file contains valid Kubernetes YAML structure
+  # for deterministic CNOC GUI validation
+  description: "Test VPC for vpc-02"
+  enabled: true
+  configuration:
+    type: "vpc"
+    priority: 100

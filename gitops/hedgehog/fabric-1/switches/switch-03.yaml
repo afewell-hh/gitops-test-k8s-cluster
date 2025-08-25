@@ -1,0 +1,17 @@
+apiVersion: wiring.githedgehog.com/v1alpha2
+kind: Switch
+metadata:
+  name: switch-03
+  namespace: default
+  labels:
+    fabric.githedgehog.com/fabric: fabric-1
+    test.githedgehog.com/generated: "true"
+spec:
+  # Generated test CRD for state-based testing
+  # This file contains valid Kubernetes YAML structure
+  # for deterministic CNOC GUI validation
+  description: "Test Switch for switch-03"
+  enabled: true
+  configuration:
+    type: "switch"
+    priority: 100

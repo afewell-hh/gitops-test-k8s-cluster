@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hedgehog-controller
+  namespace: hedgehog-system
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hedgehog-controller
+  template:
+    metadata:
+      labels:
+        app: hedgehog-controller
+    spec:
+      containers:
+      - name: controller
+        image: hedgehog/controller:latest
+        ports:
+        - containerPort: 8080

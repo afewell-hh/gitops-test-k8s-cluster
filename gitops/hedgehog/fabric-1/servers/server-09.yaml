@@ -1,0 +1,17 @@
+apiVersion: wiring.githedgehog.com/v1alpha2
+kind: Server
+metadata:
+  name: server-09
+  namespace: default
+  labels:
+    fabric.githedgehog.com/fabric: fabric-1
+    test.githedgehog.com/generated: "true"
+spec:
+  # Generated test CRD for state-based testing
+  # This file contains valid Kubernetes YAML structure
+  # for deterministic CNOC GUI validation
+  description: "Test Server for server-09"
+  enabled: true
+  configuration:
+    type: "server"
+    priority: 100

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hedgehog-cluster-config
+  namespace: hedgehog-system
+data:
+  cluster.yaml: |
+    name: fabric-1-cluster
+    domain: hedgehog.local
+    fabric: fabric-1
+    kubernetesVersion: v1.28.0
